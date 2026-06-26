@@ -349,8 +349,8 @@ do_configure:append () {
     if [ -h ${B}/src ]; then
         rm ${B}/src
     fi
-    mkdir -p $(dirname ${B}/src/${GO_IMPORT})
-    cp --archive ${S}/src/${GO_IMPORT} ${B}/src/${GO_IMPORT}
+    mkdir -p ${B}/src/${GO_IMPORT}
+    cp --archive ${S}/. ${B}/src/${GO_IMPORT}
 }
 
 do_compile() {
