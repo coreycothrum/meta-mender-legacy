@@ -358,6 +358,7 @@ do_compile() {
     export GOPATH
     PATH="${B}/bin:$PATH"
     export PATH
+    export GOFLAGS="-trimpath"
 
     # mender is using vendored dependencies, any 3rd party libraries go to into
     # /vendor directory inside mender source tree. In order for `go build` to pick
